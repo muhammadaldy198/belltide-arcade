@@ -1,0 +1,1 @@
+*{box-sizing:border-box}body{margin:0;background:#07131f;color:#ffe9b0;font-family:Georgia,serif;display:grid;place-items:center;min-height:100vh}#cabinet{text-align:center}canvas{width:min(96vw,960px);height:auto;border:6px solid #d9a441;border-radius:18px;box-shadow:0 24px 70px #000;background:#0a2a3a}#help{font:700 15px system-ui;letter-spacing:.04em}
